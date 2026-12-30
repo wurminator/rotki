@@ -15,7 +15,8 @@ DStR 2025, 1289).
 
 ## Referenzen
 
-- **Projekt-Briefing (vollständig):** `T:\Daten\ProtonDrive\My files\Dokumente\41 Obsidian\Second-Brain\01 - Projects\KryptoSteuer\rotki_CryptoSteuer — Projekt-Briefing.md`
+- **Projekt-Briefing (vollständig):** Datei `rotki_CryptoSteuer — Projekt-Briefing.md` im Obsidian-Vault
+  unter `01 - Projects/KryptoSteuer/` (liegt nicht im Repo)
 - **Plane-Board:** Projekt `rotki_CryptoSteuer` (Identifier `RCS`), ID `225e88d2-dc6b-4a59-93ea-214b237e81e2`.
 - **Repos:** Fork = `wurminator/rotki` (Remote `origin`), Upstream = `rotki/rotki` (Remote `upstream`).
   `develop` im Fork ist der Upstream-Stand ohne eigene Commits; fork-spezifische Änderungen leben auf
@@ -147,6 +148,8 @@ werden.
 
 **Starten:** Doppelklick auf `start-dev.bat` im Repo-Root. Das Skript setzt die Umgebung
 (Strawberry Perl, cargo, Node 24 via fnm), wechselt nach `frontend/` und startet `pnpm run dev:web`.
+Es erwartet cargo unter `%USERPROFILE%\.cargo` und fnm in der Winget-Installation unter
+`%LOCALAPPDATA%`.
 
 **Was dann läuft:**
 

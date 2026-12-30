@@ -16,7 +16,7 @@ REM
 REM  Usage: double-click start-dev.bat  or run:  cmd /c start-dev.bat
 REM ============================================================================
 
-setlocal enabledelayedexpansion
+setlocal
 
 echo === Setting up development environment ===
 
@@ -24,10 +24,10 @@ REM --- Strawberry Perl (must precede the Git Bash perl in PATH; openssl needs i
 set "PATH=C:\Strawberry\perl\bin;%PATH%"
 
 REM --- Rust toolchain (cargo is needed for Starling/Colibri; the version comes from rust-toolchain.toml) ---
-set "PATH=C:\Users\jwt\.cargo\bin;%PATH%"
+set "PATH=%USERPROFILE%\.cargo\bin;%PATH%"
 
-REM --- fnm (Node Version Manager) ---
-set "FNM=C:\Users\jwt\AppData\Local\Microsoft\WinGet\Packages\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+REM --- fnm (Node Version Manager, at the location the Winget package uses) ---
+set "FNM=%LOCALAPPDATA%\Microsoft\WinGet\Packages\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
 set "PATH=%FNM%;%PATH%"
 
 REM --- Activate Node 24 via fnm (rotki requires ^24 <25; Node 26 does not work) ---
