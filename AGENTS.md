@@ -503,3 +503,10 @@ Event changes invalidate balances via `rotkehlchen/db/history_events.py`. Start 
   ❌ WRONG: '0x5a0b54d5dc17e0aadc383d2db43b0a0d3e029c4c'
 - If you see "Invalid XXX account in DB" it's almost certain the address is not checksummed. Always checksum addresses you use with to_checksum_address
 - `string_to_evm_address()` is just a no-op typing function. It will not checksum the literal argument to a checksummed evm address. That means you should make sure to only give checksummed EVM address literals to it
+
+## Fork notes (rotki_CryptoSteuer)
+
+This checkout is the `wurminator/rotki` fork. Everything above is upstream rotki guidance and applies
+unchanged. The fork-specific context — the German tax layer planned on top of rotki, the Windows dev
+setup, and the few changes the fork carries relative to upstream — is in [`RCS.md`](RCS.md).
+Fork-only changes are never sent upstream to `rotki/rotki`.
